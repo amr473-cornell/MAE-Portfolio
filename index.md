@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am majoring in Mechanical Engineering with an intended minor in Law and Society. At Cornell, I am part of the Cornell AutoBoat Project Team as a mechanical team member and am the Outreach Co-Director for Society of Women Engineers. 
