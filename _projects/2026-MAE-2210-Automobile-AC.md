@@ -89,18 +89,20 @@ $$\dot{V}_1 = \dot{m}v_1 = (0.0672)(0.0482) = 0.00324\ \text{m}^3/\text{s} = 11.
 
 $$\%\,\text{difference} = \frac{|A - B|}{(A + B)/2} \times 100\%$$
 
-| Quantity | R-134a | R-1234yf | % difference |
-|---|---|---|---|
-| Evaporator pressure (bar abs) | 3.63 | 3.73 | 2.83% |
-| Condenser pressure (bar abs) | 13.2 | 13.02 | 1.29% |
-| Refrigeration effect (kJ/kg) | 129 | 96.67 | 28.8% |
-| Mass flow rate (kg/s) | 0.0503 | 0.0672 | 28.7% |
-| Compressor discharge enthalpy (kJ/kg) | 286 | 396 | 32.2% |
-| Compressor power (kW) | 1.79 | 1.98 | 10.1% |
-| Cooling COP | 3.63 | 3.29 | 9.83% |
-| Condenser heat rejection (kW) | 8.29 | 8.48 | 2.27% |
-| Inlet volume flow (m³/h) | 10.2 | 11.67 | 13.5% |
-| Pressure ratio | 3.64 | 3.49 | 4.21% |
+$$\%\,\text{change} = \frac{\text{R-1234yf} - \text{R-134a}}{\text{R-134a}} \times 100\%$$
+
+| Quantity | R-134a | R-1234yf | % difference | % change |
+|---|---|---|---|---|
+| Evaporator pressure (bar abs) | 3.63 | 3.73 | 2.83% | +2.87% |
+| Condenser pressure (bar abs) | 13.2 | 13.02 | 1.29% | −1.28% |
+| Refrigeration effect (kJ/kg) | 129 | 96.67 | 28.8% | −25.2% |
+| Mass flow rate (kg/s) | 0.0503 | 0.0672 | 28.7% | +33.6% |
+| Compressor discharge enthalpy (kJ/kg) | 286 | 396 | 32.2% | +38.3% |
+| Compressor power (kW) | 1.79 | 1.98 | 10.1% | +10.6% |
+| Cooling COP | 3.63 | 3.29 | 9.83% | −9.37% |
+| Condenser heat rejection (kW) | 8.29 | 8.48 | 2.27% | +2.29% |
+| Inlet volume flow (m³/h) | 10.2 | 11.67 | 13.5% | +14.5% |
+| Pressure ratio | 3.64 | 3.49 | 4.21% | −4.12% |
 
 
 **Required displacement** (same speed and volumetric efficiency):
