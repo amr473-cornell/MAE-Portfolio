@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Lightweight Pedestrian Truss Bridge
-description: Design of a lightweight Warren truss pedestrian bridge for the Ithaca community
+title: 2026 Bridge Design Project
+description: MAE 2020 - Statics and Mechanics of Solids Project. The goal of this project was to design a lightweight pedestrian bridge for the Ithaca community that fit the required criteria. The bridge must be able to support the given loads, have a factor of safety of 2, and have a maximum deflection of 25mm.
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/warren-bridge.jpeg
+image: /assets/images/bridge_image.jpg
 imagealt: Warren truss pedestrian bridge
 ---
 
@@ -21,7 +21,7 @@ In this portfolio project, the task was to design a lightweight pedestrian bridg
 - Minimize total weight of the structure
 - Support a distributed pedestrian load equivalent to a 30 kN vertical load symmetrically across the longitudinal trusses
 
-*Note: summary and objectives were based from provided handout
+*Note: summary and objectives were based on provided handout.
 
 
 ## Design Requirements
@@ -40,15 +40,19 @@ In this portfolio project, the task was to design a lightweight pedestrian bridg
 
 ## Proposed Truss Geometry
 
-In order to maintain simplicity and meet the requirements of the design, the chosen proposed truss geometry is a Warren bridge pictured below.
+In order to maintain simplicity and meet the requirements of the design, the chosen proposed truss geometry is a Warren bridge pictured below. 
 
-![Sketch of the Warren bridge truss]({{ "/assets/images/sketch.jpeg" | relative_url }})
+![Sketch of the Warren bridge truss]({{ "/assets/images/sketch_2.png" | relative_url }})
+
+Sketch of Warren Bridge Geometry to be Used
 
 The Warren bridge meets the following requirements:
 
 - A pinned support (located on the left) and a roller support (located on the right).
 - Being constructed entirely of straight members connected by pin joints
 - Symmetrical about the centerline of the bridge
+
+The hiehgt was selected to be 2 meters in order to keep the bridge lightweight and reduce cost. It is good to note that 2 memters is roughly 6.5 feet which is not very tall. This could propose a problem should something, or someone, over 6.5 feet need to pass over the bridge. In the concern of height, in looking at the average height of an Ithaca, NY resident, the height does not exceed 6.5 feet on average (instead roughly 5'9" -5'10" for men, 5'4"-5'5" for women).
 
 ![Dimensioned engineering drawing of the truss]({{ "/assets/images/dimensioned.jpeg" | relative_url }})
 
@@ -205,6 +209,7 @@ $$\Delta_C = \sum \frac{N\,n\,L}{EA} = \frac{1}{EA}\sum N\,n\,L$$
 
 $$\Delta_C = \frac{1}{(1.03 \times 10^{-4}\ \text{m}^2)(200\ \text{GPa})}\left(159.85\ \text{kN}\cdot\text{m}\right) = 0.00776\ \text{m} = 7.76\ \text{mm}$$
 
+Since the calculated deflection is less than the maximum allowable deflection (25 mm), this design fits the criteria of the project.
 
 ## Total Mass Calculation
 
@@ -218,6 +223,8 @@ $$\text{mass} = (\text{length})(\text{density})(\text{area}) = (32.42\ \text{m})
 
 This is for one truss so for the entire bridge the weight doubles to 52.5 kg (not accounting for a walkway).
 
+
+## Total Cost Calculation
 Given the above costs, the steel costs roughly $1.89(52.5 kg) = $99.22.
 
 Yet the cost will likely be greater to account for excess material being bought and cut down to size appropriately.
